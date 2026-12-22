@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/HOC_ReactJS/static/css/main.a1d4a323.css",
+    "main.js": "/HOC_ReactJS/static/js/main.b061f7db.js",
+    "index.html": "/HOC_ReactJS/index.html",
+    "main.a1d4a323.css.map": "/HOC_ReactJS/static/css/main.a1d4a323.css.map",
+    "main.b061f7db.js.map": "/HOC_ReactJS/static/js/main.b061f7db.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a1d4a323.css",
+    "static/js/main.b061f7db.js"
+  ]
+}
