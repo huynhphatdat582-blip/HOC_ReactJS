@@ -1,0 +1,25 @@
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 16px;
+  margin: 18px 0;
+}
+.photo {
+  margin: 0; background: white;
+  border-radius: 12px; overflow: hidden;
+}
+.photo img {
+  width: 100%; aspect-ratio: 3 / 2;
+  display: block; object-fit: cover;
+}
+.photo figcaption { padding: 10px; }
+
+
+
+echo "# HOC_ReactJS" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/huynhphatdat582-blip/HOC_ReactJS.git
+git push -u origin main

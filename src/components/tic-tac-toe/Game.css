@@ -1,0 +1,20 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  width: min(100%, 330px);
+  margin: 20px auto;
+}
+.board .cell {
+  aspect-ratio: 1;
+  padding: 0;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  font-size: clamp(28px, 9vw, 46px);
+  font-weight: 700;
+}
+.cell:not(:disabled):hover { background: #dbeafe; }
+.board .cell:disabled { opacity: 1; cursor: default; }
+.board .cell.X { color: #1d4ed8; }
+.board .cell.O { color: #be123c; }

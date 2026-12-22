@@ -1,0 +1,21 @@
+body { background: #f4f7fc; color: #16243d; }
+.app {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  text-align: center;
+}
+.app nav {
+  display: flex; justify-content: center;
+  gap: 8px; margin: 20px 0; flex-wrap: wrap;
+}
+button {
+  font: inherit; cursor: pointer; border: 0;
+  padding: 11px 18px; border-radius: 10px;
+  background: #214fba; color: white;
+}
+nav button[aria-pressed="false"] {
+  background: #e1e9f7; color: #19305e;
+}
+button:disabled { opacity: .6; cursor: default; }
+button:focus-visible { outline: 3px solid #d97706; }
